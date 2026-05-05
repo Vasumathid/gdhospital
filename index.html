@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GD Hospital – Dr. Vigneshwer Dulasidaran | Arcot, Vellore</title>
+    <meta
+      name="description"
+      content="GD Hospital in Arcot, Vellore – General Medicine & Diabetes Specialist. Dr. Vigneshwer Dulasidaran MBBS. Open 7 days a week. Call 6379336066."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --navy: #0b2545;
+        --blue: #1a4f8a;
+        --blue-light: #2563a8;
+        --sky: #e8f2fc;
+        --white: #ffffff;
+        --off: #f5f8fc;
+        --muted: #5a6a7e;
+        --gold: #d4a843;
+        --green: #1a8a5a;
+        --red: #c0392b;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Outfit", sans-serif;
+        background: var(--white);
+        color: var(--navy);
+        overflow-x: hidden;
+      }
+
+      .tamil {
+        font-family: "Noto Sans Tamil", sans-serif;
+      }
+
+      /* TOP BAR */
+      .topbar {
+        background: var(--navy);
+        color: rgba(255, 255, 255, 0.8);
+        padding: 0.5rem 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.8rem;
+      }
+      .topbar a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+      }
+      .topbar a:hover {
+        color: var(--gold);
+      }
+      .topbar-left {
+        display: flex;
+        gap: 2rem;
+      }
+      .topbar-item {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      /* NAV */
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--white);
+        box-shadow: 0 2px 20px rgba(11, 37, 69, 0.1);
+        padding: 1rem 3rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .nav-logo-icon {
+        width: 48px;
+        height: 48px;
+        background: var(--blue);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        color: white;
+        flex-shrink: 0;
+      }
+      .nav-logo-text {
+      }
+      .nav-logo-name {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1;
+      }
+      .nav-logo-name span {
+        color: var(--blue);
+      }
+      .nav-logo-sub {
+        font-size: 0.7rem;
+        color: var(--muted);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin-top: 2px;
+      }
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: var(--navy);
+        font-size: 0.88rem;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--blue);
+      }
+      .nav-appt {
+        background: var(--blue);
+        color: white;
+        padding: 0.65rem 1.5rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 600;
+        transition: background 0.2s;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .nav-appt:hover {
+        background: var(--blue-light);
+      }
+
+      /* HERO */
+      .hero {
+        background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+        padding: 5rem 3rem;
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 4rem;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "✚";
+        position: absolute;
+        right: 5%;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 28rem;
+        color: rgba(255, 255, 255, 0.03);
+        line-height: 1;
+        pointer-events: none;
+      }
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        padding: 0.4rem 1rem;
+        border-radius: 20px;
+        margin-bottom: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      .hero-tag::before {
+        content: "●";
+        color: #5fce9e;
+        font-size: 0.5rem;
+      }
+      .hero h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.5rem, 4.5vw, 3.8rem);
+        font-weight: 700;
+        line-height: 1.1;
+        color: white;
+        margin-bottom: 0.5rem;
+      }
+      .hero h1 em {
+        font-style: italic;
+        color: #a8d8ff;
+      }
+      .hero-tamil {
+        font-family: "Noto Sans Tamil", sans-serif;
+        font-size: 1.1rem;
+        color: rgba(255, 255, 255, 0.6);
+        margin-bottom: 1.5rem;
+      }
+      .hero-qual {
+        font-size: 0.92rem;
+        color: var(--gold);
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        margin-bottom: 1.5rem;
+      }
+      .hero p {
+        font-size: 0.98rem;
+        color: rgba(255, 255, 255, 0.75);
+        line-height: 1.8;
+        max-width: 480px;
+        margin-bottom: 2.5rem;
+      }
+      .hero-btns {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .btn-white {
+        background: white;
+        color: var(--navy);
+        padding: 0.9rem 2rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.92rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s;
+      }
+      .btn-white:hover {
+        background: var(--sky);
+        transform: translateY(-2px);
+      }
+      .btn-ghost {
+        background: transparent;
+        color: white;
+        padding: 0.9rem 2rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s;
+      }
+      .btn-ghost:hover {
+        border-color: white;
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      /* DOCTOR CARD */
+      .doctor-card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+      }
+      .doctor-header {
+        background: linear-gradient(160deg, #0d3a6e, #1a5a9e);
+        padding: 2.5rem 2rem 1.5rem;
+        text-align: center;
+        position: relative;
+      }
+      .doctor-avatar {
+        width: 90px;
+        height: 90px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+        margin: 0 auto 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+      }
+      .doctor-header h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: white;
+      }
+      .doctor-header p {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.7);
+        margin-top: 0.3rem;
+      }
+      .doctor-body {
+        padding: 1.5rem;
+      }
+      .doctor-spec {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.2rem;
+      }
+      .spec-tag {
+        background: var(--sky);
+        color: var(--blue);
+        font-size: 0.72rem;
+        font-weight: 600;
+        padding: 0.3rem 0.8rem;
+        border-radius: 20px;
+      }
+      .doctor-info-row {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        font-size: 0.85rem;
+        color: var(--muted);
+        padding: 0.6rem 0;
+        border-bottom: 1px solid #f0f0f0;
+      }
+      .doctor-info-row:last-child {
+        border-bottom: none;
+      }
+      .doctor-info-row strong {
+        color: var(--navy);
+      }
+      .open-badge {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: #e8f8f0;
+        color: var(--green);
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        margin-top: 1rem;
+        width: fit-content;
+      }
+      .open-badge::before {
+        content: "●";
+        font-size: 0.55rem;
+        animation: pulse 1.5s infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.4;
+        }
+      }
+
+      /* STATS */
+      .stats-bar {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background: var(--navy);
+      }
+      .stat-item {
+        padding: 2rem 1rem;
+        text-align: center;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .stat-item:last-child {
+        border-right: none;
+      }
+      .stat-num {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--gold);
+        display: block;
+        line-height: 1;
+      }
+      .stat-label {
+        font-size: 0.75rem;
+        color: rgba(255, 255, 255, 0.6);
+        margin-top: 0.4rem;
+        letter-spacing: 0.5px;
+      }
+
+      /* SERVICES */
+      .services {
+        background: var(--off);
+        padding: 5rem 3rem;
+      }
+      .section-tag {
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--blue);
+        margin-bottom: 0.6rem;
+      }
+      .section-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+        font-weight: 700;
+        line-height: 1.15;
+        margin-bottom: 0.6rem;
+      }
+      .section-sub {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.8;
+        max-width: 520px;
+        margin-bottom: 3rem;
+      }
+      .section-tamil {
+        font-family: "Noto Sans Tamil", sans-serif;
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin-bottom: 3rem;
+        margin-top: -2rem;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.2rem;
+      }
+      .service-card {
+        background: white;
+        border-radius: 8px;
+        padding: 1.8rem 1.5rem;
+        border: 1px solid rgba(11, 37, 69, 0.07);
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s,
+          border-color 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .service-card::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: var(--blue);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s;
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(11, 37, 69, 0.1);
+        border-color: rgba(26, 79, 138, 0.2);
+      }
+      .service-card:hover::after {
+        transform: scaleX(1);
+      }
+      .service-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        display: block;
+      }
+      .service-card h3 {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 0.4rem;
+        color: var(--navy);
+      }
+      .service-card p {
+        font-size: 0.83rem;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .service-tamil {
+        font-family: "Noto Sans Tamil", sans-serif;
+        font-size: 0.75rem;
+        color: var(--blue);
+        margin-top: 0.4rem;
+        font-weight: 600;
+      }
+
+      /* TIMING */
+      .timing {
+        padding: 5rem 3rem;
+        background: white;
+      }
+      .timing-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: start;
+      }
+      .timing-card {
+        background: var(--off);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .timing-card-header {
+        background: var(--navy);
+        color: white;
+        padding: 1.2rem 1.8rem;
+        font-weight: 700;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      .timing-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .timing-table tr {
+        border-bottom: 1px solid rgba(11, 37, 69, 0.07);
+      }
+      .timing-table tr:last-child {
+        border-bottom: none;
+      }
+      .timing-table td {
+        padding: 0.9rem 1.8rem;
+        font-size: 0.88rem;
+      }
+      .timing-table td:first-child {
+        color: var(--navy);
+        font-weight: 600;
+      }
+      .timing-table td:last-child {
+        color: var(--blue);
+        font-weight: 500;
+        text-align: right;
+      }
+      .timing-sunday td:last-child {
+        color: #e67e22 !important;
+      }
+
+      .location-card {
+        background: var(--off);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .location-header {
+        background: var(--blue);
+        color: white;
+        padding: 1.2rem 1.8rem;
+        font-weight: 700;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      .location-body {
+        padding: 1.5rem 1.8rem;
+      }
+      .loc-item {
+        display: flex;
+        gap: 0.8rem;
+        margin-bottom: 1.2rem;
+        font-size: 0.88rem;
+        color: var(--muted);
+        align-items: flex-start;
+      }
+      .loc-icon {
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+      .loc-item strong {
+        color: var(--navy);
+        display: block;
+        margin-bottom: 0.2rem;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .loc-item a {
+        color: var(--blue);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .loc-item a:hover {
+        text-decoration: underline;
+      }
+      .map-embed {
+        height: 200px;
+        background: linear-gradient(135deg, #b8d4f0, #8ab8e8);
+        border-radius: 6px;
+        margin-top: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-size: 2rem;
+        color: var(--blue);
+      }
+      .map-embed span {
+        font-size: 0.8rem;
+        color: var(--blue);
+        font-weight: 600;
+      }
+      .map-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        color: var(--blue);
+        font-size: 0.85rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .map-link:hover {
+        text-decoration: underline;
+      }
+
+      /* TESTIMONIALS */
+      .testimonials {
+        background: var(--off);
+        padding: 5rem 3rem;
+      }
+      .testi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+      }
+      .testi-card {
+        background: white;
+        border-radius: 8px;
+        padding: 2rem;
+        border: 1px solid rgba(11, 37, 69, 0.07);
+      }
+      .testi-stars {
+        color: var(--gold);
+        font-size: 1rem;
+        margin-bottom: 1rem;
+      }
+      .testi-text {
+        font-size: 0.9rem;
+        color: var(--muted);
+        line-height: 1.8;
+        font-style: italic;
+        margin-bottom: 1.2rem;
+      }
+      .testi-author {
+        font-weight: 700;
+        font-size: 0.88rem;
+        color: var(--navy);
+      }
+      .testi-loc {
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      /* APPOINTMENT CTA */
+      .appointment {
+        background: linear-gradient(135deg, var(--navy), var(--blue));
+        padding: 5rem 3rem;
+        text-align: center;
+      }
+      .appointment .section-tag {
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .appointment .section-title {
+        color: white;
+        max-width: 580px;
+        margin: 0 auto 0.8rem;
+      }
+      .appointment .section-tamil {
+        color: rgba(255, 255, 255, 0.5);
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+      .appointment p {
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 2.5rem;
+        font-size: 0.95rem;
+      }
+      .appt-btns {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn-whatsapp {
+        background: #25d366;
+        color: white;
+        padding: 1rem 2.5rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.95rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        transition: all 0.2s;
+      }
+      .btn-whatsapp:hover {
+        background: #1ebe5a;
+        transform: translateY(-2px);
+      }
+      .btn-call {
+        background: transparent;
+        color: white;
+        padding: 1rem 2.5rem;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        transition: all 0.2s;
+      }
+      .btn-call:hover {
+        border-color: white;
+        background: rgba(255, 255, 255, 0.1);
+      }
+
+      /* FOOTER */
+      footer {
+        background: #060f1c;
+        color: rgba(255, 255, 255, 0.45);
+        padding: 2rem 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        font-size: 0.82rem;
+      }
+      footer a {
+        color: rgba(255, 255, 255, 0.45);
+        text-decoration: none;
+      }
+      footer span {
+        color: var(--gold);
+      }
+
+      /* ANIMATIONS */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .hero > * {
+        animation: fadeUp 0.7s ease both;
+      }
+      .hero > *:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .topbar {
+          display: none;
+        }
+        nav {
+          padding: 1rem 1.5rem;
+        }
+        .nav-links {
+          display: none;
+        }
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 3rem 1.5rem;
+          gap: 2rem;
+        }
+        .hero::before {
+          display: none;
+        }
+        .stats-bar {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .stat-item {
+          border-right: none;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .timing-grid {
+          grid-template-columns: 1fr;
+        }
+        section,
+        .services,
+        .timing,
+        .testimonials,
+        .appointment {
+          padding: 3.5rem 1.5rem;
+        }
+        footer {
+          flex-direction: column;
+          text-align: center;
+          padding: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          📍 1, Kannamangalam Koot Road, Anna Nagar, Arcot – 632503
+        </div>
+        <div class="topbar-item">
+          🕐 Mon–Sat: 7:00 AM – 9:30 PM &nbsp;|&nbsp; Sun: 3:00 PM – 9:00 PM
+        </div>
+      </div>
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <a href="tel:6379336066">📞 6379336066</a>
+        </div>
+        <div class="topbar-item">
+          <a href="tel:8015748739">📞 8015748739</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <div class="nav-logo">
+        <div class="nav-logo-icon">🏥</div>
+        <div class="nav-logo-text">
+          <div class="nav-logo-name"><span>GD</span> Hospital</div>
+          <div class="nav-logo-sub">Arcot, Vellore · Est. 2019</div>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#timing">Timings</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#appointment">Contact</a></li>
+      </ul>
+      <a
+        href="https://wa.me/916379336066?text=Hi%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20GD%20Hospital."
+        class="nav-appt"
+        >💬 Book Appointment</a
+      >
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-tag">Open 7 Days a Week</div>
+        <h1>Expert Care for Your <em>Family's</em> Health</h1>
+        <div class="hero-tamil tamil">
+          உங்கள் குடும்பத்தின் ஆரோக்கியம் எங்கள் முன்னுரிமை
+        </div>
+        <div class="hero-qual">
+          Dr. Vigneshwer Dulasidaran · MBBS · General Physician & Diabetes
+          Specialist
+        </div>
+        <p>
+          GD Hospital has been proudly serving the families of Arcot and Vellore
+          for 5 years. From general health concerns to advanced diabetes
+          management — compassionate, affordable care for everyone.
+        </p>
+        <div class="hero-btns">
+          <a
+            href="https://wa.me/916379336066?text=Hi%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20GD%20Hospital."
+            class="btn-white"
+            >💬 Book via WhatsApp</a
+          >
+          <a href="tel:6379336066" class="btn-ghost">📞 Call Now</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="doctor-card">
+          <div class="doctor-header">
+            <div class="doctor-avatar">👨‍⚕️</div>
+            <h3>Dr. Vigneshwer Dulasidaran</h3>
+            <p>MBBS · General Physician & Diabetes Specialist</p>
+          </div>
+          <div class="doctor-body">
+            <div class="doctor-spec">
+              <span class="spec-tag">General Medicine</span>
+              <span class="spec-tag">Diabetes Care</span>
+              <span class="spec-tag">BP Management</span>
+              <span class="spec-tag">Child Health</span>
+              <span class="spec-tag">Women's Health</span>
+              <span class="spec-tag">Thyroid</span>
+            </div>
+            <div class="doctor-info-row">
+              🏥 <span><strong>GD Hospital</strong> · Arcot, Vellore</span>
+            </div>
+            <div class="doctor-info-row">
+              📅 <span><strong>5 Years</strong> of Clinical Practice</span>
+            </div>
+            <div class="doctor-info-row">
+              📞
+              <span
+                ><a
+                  href="tel:6379336066"
+                  style="color: var(--blue); font-weight: 600"
+                  >6379336066</a
+                >
+                /
+                <a
+                  href="tel:8015748739"
+                  style="color: var(--blue); font-weight: 600"
+                  >8015748739</a
+                ></span
+              >
+            </div>
+            <div class="open-badge">Open Today · 7:00 AM – 9:30 PM</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <div class="stat-label">Years Serving Arcot</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">7</span>
+        <div class="stat-label">Days Open Per Week</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4.9★</span>
+        <div class="stat-label">Patient Rating</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">1000+</span>
+        <div class="stat-label">Patients Treated</div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="section-tag">What We Treat</div>
+      <h2 class="section-title">Our Medical Services</h2>
+      <p class="section-sub">
+        Comprehensive healthcare for the whole family — from routine checkups to
+        specialized care. We treat all conditions with compassion and expertise.
+      </p>
+      <div class="section-tamil tamil">
+        அனைத்து நோய்களுக்கும் சிறந்த சிகிச்சை · எல்லா வயதினருக்கும்
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">🩺</span>
+          <h3>General Consultation</h3>
+          <p>
+            Fever, infections, cold, cough, headache, body pain and all common
+            illnesses treated effectively.
+          </p>
+          <div class="service-tamil tamil">பொது மருத்துவ ஆலோசனை</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🩸</span>
+          <h3>Diabetes Management</h3>
+          <p>
+            Expert diabetes care — blood sugar monitoring, insulin management,
+            diet counselling and long-term control.
+          </p>
+          <div class="service-tamil tamil">நீரிழிவு நோய் சிகிச்சை</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">❤️</span>
+          <h3>Blood Pressure & Heart</h3>
+          <p>
+            Hypertension management, cholesterol control, ECG and preventive
+            cardiac care for all ages.
+          </p>
+          <div class="service-tamil tamil">இரத்த அழுத்தம் சிகிச்சை</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">👶</span>
+          <h3>Child Healthcare</h3>
+          <p>
+            Paediatric consultations, vaccinations, growth monitoring, and
+            nutritional guidance for infants and children.
+          </p>
+          <div class="service-tamil tamil">குழந்தைகள் மருத்துவம்</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">👩</span>
+          <h3>Women's Health</h3>
+          <p>
+            Anaemia treatment, thyroid disorders, hormonal issues, prenatal
+            guidance and routine gynaecological care.
+          </p>
+          <div class="service-tamil tamil">பெண்கள் நலம்</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🦋</span>
+          <h3>Thyroid Disorders</h3>
+          <p>
+            Diagnosis and management of hypothyroidism, hyperthyroidism and
+            related conditions with regular monitoring.
+          </p>
+          <div class="service-tamil tamil">தைராய்டு சிகிச்சை</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🫁</span>
+          <h3>Respiratory Care</h3>
+          <p>
+            Asthma, bronchitis, breathing difficulties and respiratory
+            infections treated with modern protocols.
+          </p>
+          <div class="service-tamil tamil">சுவாசக் கோளாறு சிகிச்சை</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">💉</span>
+          <h3>Preventive Health</h3>
+          <p>
+            Annual checkups, vaccination schedules, health risk assessments and
+            lifestyle counselling.
+          </p>
+          <div class="service-tamil tamil">தடுப்பு மருத்துவம்</div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🧠</span>
+          <h3>Other Specialities</h3>
+          <p>
+            Skin conditions, joint pain, digestive issues, urinary problems and
+            more — all under one roof.
+          </p>
+          <div class="service-tamil tamil">அனைத்து நோய் சிகிச்சை</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMING & LOCATION -->
+    <section class="timing" id="timing">
+      <div class="section-tag">Visit Us</div>
+      <h2 class="section-title">Timings & Location</h2>
+      <p class="section-sub">
+        Walk-ins are always welcome. For faster service, WhatsApp us before
+        visiting to book your slot.
+      </p>
+      <div class="timing-grid">
+        <div class="timing-card">
+          <div class="timing-card-header">🕐 Clinic Timings</div>
+          <table class="timing-table">
+            <tr>
+              <td>Monday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>7:00 AM – 9:30 PM</td>
+            </tr>
+            <tr class="timing-sunday">
+              <td>Sunday</td>
+              <td>3:00 PM – 9:00 PM</td>
+            </tr>
+          </table>
+        </div>
+        <div class="location-card">
+          <div class="location-header">📍 Find GD Hospital</div>
+          <div class="location-body">
+            <div class="loc-item">
+              <span class="loc-icon">🏥</span>
+              <div>
+                <strong>Address</strong>
+                1, Kannamangalam Koot Road, Anna Nagar, Arcot, Tamil Nadu –
+                632503
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:6379336066">6379336066</a> &nbsp;/&nbsp;
+                <a href="tel:8015748739">8015748739</a>
+              </div>
+            </div>
+            <div class="loc-item">
+              <span class="loc-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/916379336066"
+                  >Message us for appointments</a
+                >
+              </div>
+            </div>
+            <div class="map-embed">
+              🗺️
+              <span>Google Maps Embedded Here</span>
+            </div>
+            <a
+              href="https://maps.app.goo.gl/659cgauNuzv22iVE6"
+              target="_blank"
+              class="map-link"
+              >📍 Open in Google Maps →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-tag">Patient Reviews</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <p class="section-sub">
+        Families from Arcot, Vellore and surrounding areas trust GD Hospital for
+        their healthcare needs.
+      </p>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "GD Hospital, Arcot, stands as a beacon of exceptional healthcare,
+            offering best-in-class services with a personal touch. Both the
+            doctor and the staff are renowned for their kindness,
+            professionalism, and dedication to patient care."
+          </p>
+          <div class="testi-author">D Elangovan</div>
+          <div class="testi-loc">Google Review · Arcot</div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Dr. Vigneshwar is an exceptional general physician who provides
+            top-notch care with a compassionate touch. He listens attentively to
+            patients concerns, conducts a thorough examination, and explains
+            everything clearly. I highly recommend."
+          </p>
+          <div class="testi-author">Mohan Babu</div>
+          <div class="testi-loc">Google Local Guide · Arcot</div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Very Good Doctor in Arcot for all general treatment diabetic
+            problems also. He is very kind and listening to patients problem
+            also and diagnosis is perfect."
+          </p>
+          <div class="testi-author">Vinoh Vasu</div>
+          <div class="testi-loc">Google Local Guide · 98 Reviews</div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "The doctor and nurse exhibit exceptional levels of support, with
+            Buvana, the nurse, being particularly noteworthy. The hospital is
+            well-maintained and provides top-notch treatment."
+          </p>
+          <div class="testi-author">Prashanth Appu</div>
+          <div class="testi-loc">Google Review · Arcot</div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Patient are taken care with good hospitality with correct
+            interpretation and detailed diagnosis before prescription of
+            medicine. Good place for children and elderly people with optimum
+            charge in the city."
+          </p>
+          <div class="testi-author">Pandeshwari K</div>
+          <div class="testi-loc">Google Review · Arcot</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPOINTMENT -->
+    <section class="appointment" id="appointment">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Book Your Appointment Today</h2>
+      <div class="section-tamil tamil">
+        இன்றே உங்கள் சந்திப்பை பதிவு செய்யுங்கள்
+      </div>
+      <p>
+        Don't delay your health. Contact GD Hospital now — we respond within
+        minutes and are open 7 days a week.
+      </p>
+      <div class="appt-btns">
+        <a
+          href="https://wa.me/916379336066?text=Hi%20Doctor%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20GD%20Hospital."
+          class="btn-whatsapp"
+          >💬 WhatsApp Us</a
+        >
+        <a href="tel:6379336066" class="btn-call">📞 6379336066</a>
+        <a href="tel:8015748739" class="btn-call">📞 8015748739</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        © 2026 <span>GD Hospital</span> · 1, Kannamangalam Koot Road, Anna
+        Nagar, Arcot – 632503
+      </div>
+      <div>
+        Website by <span>Budget Website Developers</span> · Vellore ·
+        <a href="tel:9003643649">90036 43649</a>
+      </div>
+    </footer>
+  </body>
+</html>
